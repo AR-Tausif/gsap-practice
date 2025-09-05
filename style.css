@@ -1,1 +1,23 @@
-/* Add styles here */
+.container{
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+}
+
+.circle{
+    width: 120px;
+    height: 120px;
+    background-color: blue;
+    border-radius: 100%;
+}
+.box{
+    width:120px;
+    height: 120px;
+    background: red;
+}
+.circle2{
+    width: 120px;
+    height: 120px;
+    background: yellow;
+    border-radius: 100%;
+}
